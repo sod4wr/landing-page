@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Landing Page | João da Silva</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:#f4f7fc;
+    color:#333;
+}
+
+/* MENU */
+
+header{
+    background:#0f172a;
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,.2);
+}
+
+nav{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+.logo{
+    color:#fff;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav li{
+    margin-left:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#fff;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* HERO */
+
+.hero{
+    height:100vh;
+    background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.hero-content{
+    display:flex;
+    align-items:center;
+    gap:60px;
+    flex-wrap:wrap;
+}
+
+.hero img{
+    width:260px;
+    border-radius:50%;
+    border:6px solid white;
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+.hero-text{
+    max-width:600px;
+}
+
+.hero h1{
+    font-size:55px;
+}
+
+.hero h2{
+    margin:15px 0;
+    color:#93c5fd;
+}
+
+.hero p{
+    margin-bottom:25px;
+    line-height:1.8;
+}
+
+.botao{
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    padding:15px 30px;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.botao:hover{
+    background:#0284c7;
+}
+
+/* GERAL */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+section{
+    padding:100px 0;
+}
+
+.titulo{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:40px;
+    color:#0f172a;
+}
+
+/* SOBRE */
+
+.sobre{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.sobre img{
+    width:100%;
+    border-radius:15px;
+}
+
+/* HABILIDADES */
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.skill{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.barra{
+    background:#ddd;
+    height:12px;
+    border-radius:10px;
+    margin-top:10px;
+}
+
+.progresso{
+    height:12px;
+    border-radius:10px;
+    background:#2563eb;
+}
+
+/* PROJETOS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card .texto{
+    padding:20px;
+}
+
+/* ASIDE */
+
+aside{
+    background:#0f172a;
+    color:white;
+    padding:60px 20px;
+}
+
+.info{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.info div{
+    background:#1e293b;
+    padding:20px;
+    border-radius:10px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#020617;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:900px){
+
+.hero-content{
+    flex-direction:column;
+    text-align:center;
+}
+
+.sobre{
+    grid-template-columns:1fr;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">João Silva</div>
+
+<ul>
+<li><a href="#sobre">Sobre</a></li>
+<li><a href="#habilidades">Habilidades</a></li>
+<li><a href="#projetos">Projetos</a></li>
+<li><a href="#extras">Extras</a></li>
+<li><a href="#contato">Contato</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<img src="https://via.placeholder.com/300" alt="Minha Foto">
+
+<div class="hero-text">
+
+<h1>João da Silva</h1>
+
+<h2>Desenvolvedor Front-end</h2>
+
+<p>
+Transformando ideias em experiências digitais modernas,
+responsivas e intuitivas utilizando HTML, CSS e JavaScript.
+</p>
+
+<a href="#projetos" class="botao">Ver Projetos</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="sobre">
+
+<div class="container">
+
+<h2 class="titulo">Sobre Mim</h2>
+
+<div class="sobre">
+
+<div>
+
+<p>
+Sou estudante de Desenvolvimento de Sistemas apaixonado por tecnologia e programação.
+Tenho interesse em desenvolvimento web, interfaces modernas e experiência do usuário.
+Busco sempre aprender novas ferramentas e evoluir profissionalmente.
+</p>
+
+<br>
+
+<p>
+Meu objetivo é atuar como desenvolvedor, criando soluções eficientes e inovadoras para empresas e usuários.
+</p>
+
+</div>
+
+<img src="https://via.placeholder.com/600x400">
+
+</div>
+
+</div>
+
+</section>
+
+<section id="habilidades">
+
+<div class="container">
+
+<h2 class="titulo">Habilidades</h2>
+
+<div class="skills">
+
+<div class="skill">
+<h3>HTML</h3>
+<div class="barra">
+<div class="progresso" style="width:95%"></div>
+</div>
+</div>
+
+<div class="skill">
+<h3>CSS</h3>
+<div class="barra">
+<div class="progresso" style="width:90%"></div>
+</div>
+</div>
+
+<div class="skill">
+<h3>JavaScript</h3>
+<div class="barra">
+<div class="progresso" style="width:75%"></div>
+</div>
+</div>
+
+<div class="skill">
+<h3>Git/GitHub</h3>
+<div class="barra">
+<div class="progresso" style="width:80%"></div>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="projetos">
+
+<div class="container">
+
+<h2 class="titulo">Projetos</h2>
+
+<div class="cards">
+
+<article class="card">
+
+<img src="https://picsum.photos/600/400?1">
+
+<div class="texto">
+
+<h3>Loja Virtual</h3>
+
+<p>
+E-commerce desenvolvido utilizando HTML e CSS com layout moderno e totalmente responsivo.
+</p>
+
+</div>
+
+</article>
+
+<article class="card">
+
+<img src="https://picsum.photos/600/400?2">
+
+<div class="texto">
+
+<h3>Sistema Escolar</h3>
+
+<p>
+Projeto fictício para gerenciamento de alunos, notas e disciplinas.
+</p>
+
+</div>
+
+</article>
+
+<article class="card">
+
+<img src="https://picsum.photos/600/400?3">
+
+<div class="texto">
+
+<h3>Portfólio Pessoal</h3>
+
+<p>
+Site criado para apresentar projetos, habilidades e experiências profissionais.
+</p>
+
+</div>
+
+</article>
+
+</div>
+
+</div>
+
+</section>
+
+<aside id="extras">
+
+<div class="container">
+
+<h2 class="titulo" style="color:white;">Informações Extras</h2>
+
+<div class="info">
+
+<div>
+
+<h3>🎮 Hobbies</h3>
+
+<p>Programação, games, leitura, viagens e academia.</p>
+
+</div>
+
+<div>
+
+<h3>🌐 Redes</h3>
+
+<p>GitHub</p>
+<p>LinkedIn</p>
+<p>Instagram</p>
+
+</div>
+
+<div>
+
+<h3>🎯 Objetivo</h3>
+
+<p>Conquistar minha primeira oportunidade como desenvolvedor Front-end.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</aside>
+
+<footer id="contato">
+
+<h3>Contato</h3>
+
+<p>📧 joao@email.com</p>
+
+<p>📱 (11) 99999-9999</p>
+
+<br>
+
+<p>© 2026 João da Silva - Todos os direitos reservados.</p>
+
+</footer>
+
+</body>
+</html>
